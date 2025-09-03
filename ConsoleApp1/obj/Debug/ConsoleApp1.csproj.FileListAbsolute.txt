@@ -1,0 +1,7 @@
+C:\RAIDEN\RAIDEN\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+C:\RAIDEN\RAIDEN\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+C:\RAIDEN\RAIDEN\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+C:\RAIDEN\RAIDEN\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+C:\RAIDEN\RAIDEN\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\RAIDEN\RAIDEN\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+C:\RAIDEN\RAIDEN\ConsoleApp1\obj\Debug\ConsoleApp1.pdb

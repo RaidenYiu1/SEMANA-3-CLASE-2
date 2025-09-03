@@ -1,0 +1,8 @@
+C:\RAIDEN\RAIDEN\RAIDEN\bin\Debug\RAIDEN.exe.config
+C:\RAIDEN\RAIDEN\RAIDEN\bin\Debug\RAIDEN.exe
+C:\RAIDEN\RAIDEN\RAIDEN\bin\Debug\RAIDEN.pdb
+C:\RAIDEN\RAIDEN\RAIDEN\obj\Debug\RAIDEN.csproj.AssemblyReference.cache
+C:\RAIDEN\RAIDEN\RAIDEN\obj\Debug\RAIDEN.csproj.CoreCompileInputs.cache
+C:\RAIDEN\RAIDEN\RAIDEN\obj\Debug\RAIDEN.exe
+C:\RAIDEN\RAIDEN\RAIDEN\obj\Debug\RAIDEN.pdb
+C:\RAIDEN\RAIDEN\RAIDEN\obj\Debug\RAIDEN.exe.config
